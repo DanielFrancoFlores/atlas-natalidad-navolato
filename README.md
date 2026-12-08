@@ -38,4 +38,4 @@ Desarrollar un producto de datos funcional que integre información demográfica
 * Jesús Gabriel Urquidez Pérez
 * https://atlas-natalidad-navolato-8go9sjskldeefnndef7fwe.streamlit.app/
 
-#Tambien nos ayudo en el proceso la Dr. Lidia Yadira Pérez Aguilar
+### Tambien nos ayudo en el proceso la Dr. Lidia Yadira Pérez Aguilar
