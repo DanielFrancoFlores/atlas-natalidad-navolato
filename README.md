@@ -35,4 +35,5 @@ Desarrollar un producto de datos funcional que integre información demográfica
 * Daniel Rigoberto Franco Flores
 * Jorge Luis Robles Valentin
 * Jesús Santiago Haros Zazueta
-* Jesús Gabriel Urquidez Pérez 
+* Jesús Gabriel Urquidez Pérez
+* https://atlas-natalidad-navolato-8go9sjskldeefnndef7fwe.streamlit.app/
