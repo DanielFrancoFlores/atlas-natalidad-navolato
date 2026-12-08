@@ -30,3 +30,9 @@ Desarrollar un producto de datos funcional que integre información demográfica
 ## 5. Ética, Privacidad y Visualización Responsable
 * Todos los datos utilizados son de acceso público oficial y están agregados a nivel localidad, garantizando el anonimato y la protección de datos personales.
 * Las visualizaciones mantienen escalas proporcionales con inicio en cero en los ejes de comparación para evitar interpretaciones sesgadas.
+
+* ## 6. Integrantes del equipo:
+* Daniel Rigoberto Franco Flores
+* Jorge Luis Robles Valentin
+* Jesús Santiago Haros Zazueta
+* Jesús Gabriel Urquidez Pérez 
