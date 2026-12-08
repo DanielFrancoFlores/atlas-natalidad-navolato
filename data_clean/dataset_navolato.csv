@@ -1,0 +1,499 @@
+﻿localidad,colonia,ano,poblacion_total,poblacion_mujeres_15_49,nacimientos,indice_natalidad,latitud,longitud,distancia_al_rio_km,tipo_zona,numero_calles,acceso_servicios
+Navolato,Navolato,2020,30796,8228,487,15.81,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2020,537,110,7,13.04,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2020,680,149,9,13.24,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2020,2137,542,32,14.97,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2020,501,118,7,13.97,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2020,259,52,3,11.58,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2020,1066,269,16,15.01,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2020,512,106,6,11.72,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2020,982,234,14,14.26,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2020,700,184,11,15.71,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2020,1207,292,17,14.08,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2020,281,67,4,14.23,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2020,625,145,9,14.4,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2020,893,206,12,13.44,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2020,987,252,15,15.2,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2020,685,164,10,14.6,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2020,2811,637,38,13.52,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2020,318,69,4,12.58,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2020,1100,273,16,14.55,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2020,1505,368,22,14.62,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2020,2069,477,28,13.53,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2020,537,147,9,16.76,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2020,294,69,4,13.61,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2020,2563,578,34,13.27,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2020,831,228,13,15.64,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2020,922,210,12,13.02,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2020,420,87,5,11.9,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2020,1242,314,19,15.3,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2020,595,129,8,13.45,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2020,793,194,11,13.87,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2020,406,83,5,12.32,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2020,10978,2917,173,15.76,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2020,534,135,8,14.98,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2020,623,137,8,12.84,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2020,754,171,10,13.26,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2020,844,218,13,15.4,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2020,1374,310,18,13.1,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2020,791,198,12,15.17,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2020,594,148,9,15.15,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2020,1308,337,20,15.29,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2020,1648,385,23,13.96,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2020,987,261,15,15.2,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2020,2863,831,49,17.11,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2020,952,233,14,14.71,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2020,1438,340,20,13.91,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2020,487,129,8,16.43,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2020,1256,325,19,15.13,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2020,272,73,4,14.71,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2020,257,65,4,15.56,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2020,410,100,6,14.63,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2020,615,158,9,14.63,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2020,836,201,12,14.35,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2020,636,161,10,15.72,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2020,470,121,7,14.89,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2020,587,124,7,11.93,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2020,1109,233,14,12.62,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2020,272,53,3,11.03,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2020,1212,305,18,14.85,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2020,560,148,9,16.07,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2020,4123,1054,62,15.04,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2020,998,251,15,15.03,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2020,806,201,12,14.89,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2020,824,218,13,15.78,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2020,33496,8952,530,15.82,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2020,275,70,4,14.55,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2020,279,53,3,10.75,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2020,473,102,6,12.68,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2020,467,117,7,14.99,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2020,299,65,4,13.38,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2020,329,89,5,15.2,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2020,628,156,9,14.33,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2020,259,60,4,15.44,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2020,311,72,4,12.86,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2020,623,147,9,14.45,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2020,331,85,5,15.11,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2020,393,87,5,12.72,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2020,508,137,8,15.75,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2020,481,127,8,16.63,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2020,280,64,4,14.29,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2020,394,87,5,12.69,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2020,479,118,7,14.61,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2020,579,153,9,15.54,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2020,266,70,4,15.04,24.726493,-107.614241,8.03,costera,0,6
+Navolato,Navolato,2021,31135,8319,543,17.44,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2021,543,111,7,12.89,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2021,687,151,10,14.56,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2021,2161,548,36,16.66,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2021,507,119,8,15.78,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2021,262,53,3,11.45,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2021,1078,272,18,16.7,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2021,518,107,7,13.51,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2021,993,237,15,15.11,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2021,708,186,12,16.95,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2021,1220,295,19,15.57,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2021,284,68,4,14.08,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2021,632,147,10,15.82,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2021,903,208,14,15.5,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2021,998,255,17,17.03,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2021,693,166,11,15.87,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2021,2842,644,42,14.78,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2021,321,70,5,15.58,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2021,1112,276,18,16.19,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2021,1522,372,24,15.77,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2021,2092,482,31,14.82,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2021,543,149,10,18.42,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2021,297,70,5,16.84,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2021,2591,584,38,14.67,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2021,840,231,15,17.86,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2021,932,212,14,15.02,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2021,425,88,6,14.12,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2021,1256,317,21,16.72,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2021,602,130,9,14.95,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2021,802,196,13,16.21,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2021,410,84,5,12.2,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2021,11099,2949,192,17.3,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2021,540,136,9,16.67,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2021,630,139,9,14.29,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2021,762,173,11,14.44,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2021,853,220,14,16.41,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2021,1389,313,20,14.4,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2021,800,200,13,16.25,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2021,601,150,10,16.64,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2021,1322,341,22,16.64,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2021,1666,389,25,15.01,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2021,998,264,17,17.03,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2021,2894,840,55,19.0,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2021,962,236,15,15.59,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2021,1454,344,22,15.13,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2021,492,130,9,18.29,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2021,1270,329,21,16.54,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2021,275,74,5,18.18,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2021,260,66,4,15.38,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2021,415,101,7,16.87,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2021,622,160,10,16.08,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2021,845,203,13,15.38,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2021,643,163,11,17.11,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2021,475,122,8,16.84,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2021,593,125,8,13.49,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2021,1121,236,15,13.38,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2021,275,54,3,10.91,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2021,1225,308,20,16.33,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2021,566,150,10,17.67,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2021,4168,1066,70,16.79,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2021,1009,254,17,16.85,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2021,815,203,13,15.95,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2021,833,220,14,16.81,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2021,33864,9050,590,17.42,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2021,278,71,5,17.99,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2021,282,54,3,10.64,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2021,478,103,7,14.64,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2021,472,118,8,16.95,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2021,302,66,4,13.25,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2021,333,90,6,18.02,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2021,635,158,10,15.75,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2021,262,61,4,15.27,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2021,314,73,5,15.92,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2021,630,149,10,15.87,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2021,335,86,6,17.91,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2021,397,88,6,15.11,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2021,514,139,9,17.51,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2021,486,128,8,16.46,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2021,283,65,4,14.13,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2021,398,88,6,15.08,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2021,484,119,8,16.53,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2021,585,155,10,17.09,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2021,269,71,5,18.59,24.726493,-107.614241,8.03,costera,0,6
+Navolato,Navolato,2022,31474,8409,596,18.94,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2022,549,112,8,14.57,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2022,695,152,11,15.83,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2022,2184,554,39,17.86,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2022,512,121,9,17.58,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2022,265,53,4,15.09,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2022,1089,275,19,17.45,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2022,523,108,8,15.3,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2022,1004,239,17,16.93,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2022,715,188,13,18.18,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2022,1234,298,21,17.02,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2022,287,68,5,17.42,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2022,639,148,11,17.21,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2022,913,211,15,16.43,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2022,1009,258,18,17.84,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2022,700,168,12,17.14,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2022,2873,651,46,16.01,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2022,325,71,5,15.38,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2022,1124,279,20,17.79,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2022,1538,376,27,17.56,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2022,2115,487,35,16.55,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2022,549,150,11,20.04,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2022,300,71,5,16.67,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2022,2619,591,42,16.04,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2022,849,233,17,20.02,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2022,942,215,15,15.92,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2022,429,89,6,13.99,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2022,1269,321,23,18.12,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2022,608,132,9,14.8,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2022,810,198,14,17.28,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2022,415,85,6,14.46,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2022,11220,2981,211,18.81,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2022,546,138,10,18.32,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2022,637,140,10,15.7,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2022,771,175,12,15.56,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2022,863,223,16,18.54,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2022,1404,317,22,15.67,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2022,808,202,14,17.33,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2022,607,151,11,18.12,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2022,1337,344,24,17.95,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2022,1684,393,28,16.63,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2022,1009,267,19,18.83,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2022,2926,849,60,20.51,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2022,973,238,17,17.47,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2022,1470,347,25,17.01,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2022,498,132,9,18.07,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2022,1284,332,24,18.69,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2022,278,75,5,17.99,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2022,263,66,5,19.01,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2022,419,102,7,16.71,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2022,629,161,11,17.49,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2022,854,205,15,17.56,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2022,650,165,12,18.46,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2022,480,124,9,18.75,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2022,600,127,9,15.0,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2022,1133,238,17,15.0,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2022,278,54,4,14.39,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2022,1239,312,22,17.76,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2022,572,151,11,19.23,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2022,4214,1077,76,18.04,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2022,1020,257,18,17.65,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2022,824,205,15,18.2,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2022,842,223,16,19.0,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2022,34233,9149,648,18.93,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2022,281,72,5,17.79,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2022,285,54,4,14.04,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2022,483,104,7,14.49,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2022,477,120,8,16.77,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2022,306,66,5,16.34,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2022,336,91,6,17.86,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2022,642,159,11,17.13,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2022,265,61,4,15.09,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2022,318,74,5,15.72,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2022,637,150,11,17.27,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2022,338,87,6,17.75,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2022,402,89,6,14.93,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2022,519,140,10,19.27,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2022,492,130,9,18.29,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2022,286,65,5,17.48,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2022,403,89,6,14.89,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2022,490,121,9,18.37,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2022,592,156,11,18.58,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2022,272,72,5,18.38,24.726493,-107.614241,8.03,costera,0,6
+Navolato,Navolato,2023,31812,8500,526,16.53,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2023,555,114,7,12.61,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2023,702,154,10,14.25,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2023,2208,560,35,15.85,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2023,518,122,8,15.44,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2023,268,54,3,11.19,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2023,1101,278,17,15.44,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2023,529,109,7,13.23,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2023,1014,242,15,14.79,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2023,723,190,12,16.6,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2023,1247,302,19,15.24,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2023,290,69,4,13.79,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2023,646,150,9,13.93,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2023,922,213,13,14.1,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2023,1020,260,16,15.69,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2023,708,169,10,14.12,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2023,2904,658,41,14.12,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2023,328,71,4,12.2,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2023,1136,282,17,14.96,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2023,1555,380,24,15.43,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2023,2137,493,30,14.04,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2023,555,152,9,16.22,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2023,304,71,4,13.16,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2023,2648,597,37,13.97,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2023,858,236,15,17.48,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2023,952,217,13,13.66,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2023,434,90,6,13.82,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2023,1283,324,20,15.59,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2023,615,133,8,13.01,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2023,819,200,12,14.65,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2023,419,86,5,11.93,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2023,11340,3013,186,16.4,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2023,552,139,9,16.3,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2023,644,142,9,13.98,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2023,779,177,11,14.12,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2023,872,225,14,16.06,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2023,1419,320,20,14.09,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2023,817,205,13,15.91,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2023,614,153,9,14.66,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2023,1351,348,22,16.28,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2023,1702,398,25,14.69,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2023,1020,270,17,16.67,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2023,2957,858,53,17.92,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2023,983,241,15,15.26,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2023,1485,351,22,14.81,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2023,503,133,8,15.9,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2023,1297,336,21,16.19,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2023,281,75,5,17.79,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2023,265,67,4,15.09,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2023,424,103,6,14.15,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2023,635,163,10,15.75,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2023,864,208,13,15.05,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2023,657,166,10,15.22,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2023,486,125,8,16.46,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2023,606,128,8,13.2,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2023,1146,241,15,13.09,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2023,281,55,3,10.68,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2023,1252,315,19,15.18,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2023,578,153,9,15.57,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2023,4259,1089,67,15.73,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2023,1031,259,16,15.52,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2023,833,208,13,15.61,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2023,851,225,14,16.45,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2023,34601,9247,572,16.53,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2023,284,72,4,14.08,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2023,288,55,3,10.42,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2023,489,105,7,14.31,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2023,482,121,7,14.52,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2023,309,67,4,12.94,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2023,340,92,6,17.65,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2023,649,161,10,15.41,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2023,268,62,4,14.93,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2023,321,74,5,15.58,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2023,644,152,9,13.98,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2023,342,88,5,14.62,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2023,406,90,6,14.78,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2023,525,142,9,17.14,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2023,497,131,8,16.1,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2023,289,66,4,13.84,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2023,407,90,6,14.74,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2023,495,122,8,16.16,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2023,598,158,10,16.72,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2023,275,72,4,14.55,24.726493,-107.614241,8.03,costera,0,6
+Navolato,Navolato,2024,32151,8590,498,15.49,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2024,561,115,7,12.48,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2024,710,156,9,12.68,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2024,2231,566,33,14.79,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2024,523,123,7,13.38,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2024,270,54,3,11.11,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2024,1113,281,16,14.38,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2024,535,111,6,11.21,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2024,1025,244,14,13.66,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2024,731,192,11,15.05,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2024,1260,305,18,14.29,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2024,293,70,4,13.65,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2024,652,151,9,13.8,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2024,932,215,12,12.88,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2024,1030,263,15,14.56,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2024,715,171,10,13.99,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2024,2935,665,39,13.29,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2024,332,72,4,12.05,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2024,1148,285,17,14.81,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2024,1571,384,22,14.0,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2024,2160,498,29,13.43,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2024,561,153,9,16.04,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2024,307,72,4,13.03,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2024,2676,603,35,13.08,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2024,868,238,14,16.13,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2024,963,219,13,13.5,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2024,438,91,5,11.42,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2024,1297,328,19,14.65,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2024,621,135,8,12.88,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2024,828,203,12,14.49,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2024,424,87,5,11.79,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2024,11461,3045,177,15.44,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2024,557,141,8,14.36,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2024,650,143,8,12.31,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2024,787,179,10,12.71,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2024,881,228,13,14.76,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2024,1434,324,19,13.25,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2024,826,207,12,14.53,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2024,620,155,9,14.52,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2024,1366,352,20,14.64,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2024,1721,402,23,13.36,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2024,1030,272,16,15.53,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2024,2989,868,50,16.73,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2024,994,243,14,14.08,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2024,1501,355,21,13.99,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2024,508,135,8,15.75,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2024,1311,339,20,15.26,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2024,284,76,4,14.08,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2024,268,68,4,14.93,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2024,428,104,6,14.02,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2024,642,165,10,15.58,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2024,873,210,12,13.75,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2024,664,168,10,15.06,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2024,491,126,7,14.26,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2024,613,129,8,13.05,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2024,1158,243,14,12.09,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2024,284,55,3,10.56,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2024,1265,318,18,14.23,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2024,585,155,9,15.38,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2024,4304,1100,64,14.87,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2024,1042,262,15,14.4,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2024,841,210,12,14.27,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2024,860,228,13,15.12,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2024,34970,9346,542,15.5,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2024,287,73,4,13.94,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2024,291,55,3,10.31,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2024,494,106,6,12.15,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2024,488,122,7,14.34,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2024,312,68,4,12.82,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2024,343,93,5,14.58,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2024,656,163,9,13.72,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2024,270,63,4,14.81,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2024,325,75,4,12.31,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2024,650,153,9,13.85,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2024,346,89,5,14.45,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2024,410,91,5,12.2,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2024,530,143,8,15.09,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2024,502,133,8,15.94,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2024,292,67,4,13.7,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2024,411,91,5,12.17,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2024,500,123,7,14.0,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2024,604,160,9,14.9,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2024,278,73,4,14.39,24.726493,-107.614241,8.03,costera,0,6
+Navolato,Navolato,2025,32490,8681,460,14.16,24.767219,-107.69676,1.44,urbana,333,9
+Aguapepito,Aguapepito,2025,567,116,6,10.58,24.593957,-107.673757,17.39,costera,0,6
+Licenciado Alfredo Valdez Montoya,Licenciado Alfredo Valdez Montoya,2025,717,157,8,11.16,24.702942,-107.821845,11.83,costera,0,6
+Altata,Altata,2025,2255,572,30,13.3,24.63577,-107.931038,25.14,costera,0,6
+Los Arredondo (Los Arredondo de San Pedro),Los Arredondo (Los Arredondo de San Pedro),2025,529,124,7,13.23,24.78412,-107.590328,10.61,rural,0,5
+Bachigualatillo,Bachigualatillo,2025,273,55,3,10.99,24.71422,-107.712361,4.44,rural,0,5
+Bachimeto,Bachimeto,2025,1125,284,15,13.33,24.741282,-107.74324,2.81,costera,0,6
+Bachoco,Bachoco,2025,540,112,6,11.11,24.795008,-107.805919,9.87,costera,0,6
+La Bandera,La Bandera,2025,1036,247,13,12.55,24.700663,-107.863952,15.8,costera,0,6
+Baricueto Dos,Baricueto Dos,2025,738,194,10,13.55,24.718806,-107.721864,3.89,rural,0,5
+Bariometo,Bariometo,2025,1273,308,16,12.57,24.767047,-107.660511,3.28,rural,2,5
+Bariometo Segundo,Bariometo Segundo,2025,296,71,4,13.51,24.656513,-107.89558,20.87,costera,0,6
+El Batallón,El Batallón,2025,659,153,8,12.14,24.764411,-107.590236,10.14,rural,0,5
+El Bledal,El Bledal,2025,942,217,12,12.74,24.823516,-107.808972,11.89,costera,0,6
+El Bolsón,El Bolsón,2025,1041,266,14,13.45,24.775345,-107.722793,2.36,rural,46,5
+Campo Cinco Hermanos (Emiliano Zapata),Campo Cinco Hermanos (Emiliano Zapata),2025,723,173,9,12.45,24.808346,-107.859402,15.4,costera,0,6
+El Castillo,El Castillo,2025,2966,672,36,12.14,24.543608,-107.702419,22.94,costera,0,6
+Cinco de Mayo,Cinco de Mayo,2025,335,73,4,11.94,24.838494,-107.743948,9.66,rural,0,5
+Cofradía de la Loma,Cofradía de la Loma,2025,1160,288,15,12.93,24.779694,-107.69339,2.69,rural,54,5
+Cofradía de Navolato (Cofradía de los Rocha),Cofradía de Navolato (Cofradía de los Rocha),2025,1588,388,21,13.22,24.768362,-107.642825,5.02,rural,0,5
+Dautillos,Dautillos,2025,2183,503,27,12.37,24.722729,-107.974677,26.1,costera,0,6
+Ezequiel Leyva (Tacuache),Ezequiel Leyva (Tacuache),2025,567,155,8,14.11,24.714362,-107.795565,8.89,rural,0,5
+La Higuerita,La Higuerita,2025,310,73,4,12.9,24.720422,-107.755732,5.24,rural,0,5
+Juan Aldama (El Tigre),Juan Aldama (El Tigre),2025,2704,610,32,11.83,24.938225,-107.822701,22.92,agricola,0,7
+El Limoncito,El Limoncito,2025,877,241,13,14.82,24.758792,-107.737139,1.89,rural,2,5
+Lo de Reyes,Lo de Reyes,2025,973,222,12,12.33,24.760626,-107.770623,5.26,rural,0,5
+Lo de Sauceda,Lo de Sauceda,2025,443,92,5,11.29,24.798724,-107.617816,8.77,rural,0,5
+Colonia Michoacana,Colonia Michoacana,2025,1310,331,18,13.74,24.724006,-107.633874,6.31,rural,0,5
+Sataya,Sataya,2025,628,136,7,11.15,24.629323,-107.655749,13.83,costera,0,6
+Otameto,Otameto,2025,837,205,11,13.14,24.729681,-107.738478,3.32,costera,0,6
+La Pipima,La Pipima,2025,428,88,5,11.68,24.694473,-107.689697,6.18,costera,0,6
+General Ángel Flores (La Palma),General Ángel Flores (La Palma),2025,11582,3077,163,14.07,24.817831,-107.653604,7.84,urbana,0,9
+Río Viejo,Río Viejo,2025,563,142,8,14.21,24.781393,-107.677915,3.13,rural,0,5
+Rosa Morada,Rosa Morada,2025,657,145,8,12.18,24.67229,-107.691586,8.65,costera,0,6
+Las Trancas,Las Trancas,2025,795,180,10,12.58,24.715673,-107.742259,4.84,rural,0,5
+El Vergel,El Vergel,2025,890,230,12,13.48,24.716857,-107.799205,9.09,rural,0,5
+El Potrero de Sataya,El Potrero de Sataya,2025,1450,327,17,11.72,24.689681,-107.709497,7.02,costera,0,6
+Villamoros,Villamoros,2025,835,209,11,13.17,24.665336,-107.672623,9.56,costera,0,6
+La Vuelta,La Vuelta,2025,627,156,8,12.76,24.71549,-107.705461,4.19,rural,0,5
+Yebavito,Yebavito,2025,1380,356,19,13.77,24.769111,-107.608838,8.39,rural,0,5
+Las Aguamitas,Las Aguamitas,2025,1739,406,22,12.65,24.573765,-107.799172,21.54,costera,0,6
+Ejido Convención de Aguascalientes,Ejido Convención de Aguascalientes,2025,1041,275,15,14.41,24.757354,-107.633062,5.74,rural,0,5
+Batauto (Laguna de Batauto),Batauto (Laguna de Batauto),2025,3020,877,46,15.23,24.572732,-107.583038,22.42,costera,0,6
+La Bebelama de San Pedro,La Bebelama de San Pedro,2025,1004,246,13,12.95,24.792011,-107.573288,12.52,rural,0,5
+Campo Balbuena,Campo Balbuena,2025,1517,359,19,12.52,24.746077,-107.550374,14.06,rural,0,5
+Campo Campaña,Campo Campaña,2025,514,136,7,13.62,24.663137,-107.570664,15.4,rural,0,5
+Lo de Jesús [Campo Romero],Lo de Jesús [Campo Romero],2025,1325,343,18,13.58,24.678898,-107.545703,16.54,rural,0,5
+Campo Vital (Cofradía de la Estancia Número Dos),Campo Vital (Cofradía de la Estancia Número Dos),2025,287,77,4,13.94,24.733528,-107.59498,9.72,rural,0,5
+Cañada Guamuchilito,Cañada Guamuchilito,2025,271,69,4,14.76,24.839582,-107.721268,9.45,costera,0,6
+Casa Blanca (Ángeles Dos),Casa Blanca (Ángeles Dos),2025,433,106,6,13.86,24.821116,-107.889962,18.8,costera,0,6
+Campo Clouthier,Campo Clouthier,2025,649,167,9,13.87,24.589717,-107.534019,23.74,costera,0,6
+Cofradía de San Pedro (Cofradía de la Estancia),Cofradía de San Pedro (Cofradía de la Estancia),2025,882,212,11,12.47,24.798489,-107.602874,10.06,rural,0,5
+La Curva (La Curva de San Pedro),La Curva (La Curva de San Pedro),2025,671,170,9,13.41,24.725982,-107.596242,9.79,rural,0,5
+Laguna de San Pedro,Laguna de San Pedro,2025,496,128,7,14.11,24.771801,-107.59322,10.0,rural,0,5
+Colonia Michoacana (Luis Vélez),Colonia Michoacana (Luis Vélez),2025,619,131,7,11.31,24.665556,-107.611949,12.22,rural,0,5
+El Molino,El Molino,2025,1170,246,13,11.11,24.570931,-107.665429,20.02,costera,0,6
+El Portugués (El Campito),El Portugués (El Campito),2025,287,56,3,10.45,24.749484,-107.82604,10.83,costera,0,6
+Las Puentes (Guadalupe Victoria),Las Puentes (Guadalupe Victoria),2025,1279,322,17,13.29,24.532596,-107.540232,28.45,costera,0,6
+Sacrificio (El Serrucho),Sacrificio (El Serrucho),2025,591,156,8,13.54,24.607919,-107.542893,21.64,costera,0,6
+San Pedro,San Pedro,2025,4350,1112,59,13.56,24.773522,-107.553993,13.92,agricola,0,7
+La Sinaloa,La Sinaloa,2025,1053,265,14,13.3,24.768241,-107.624234,6.85,rural,0,5
+Toboloto,Toboloto,2025,850,212,11,12.94,24.750313,-107.726013,0.8,rural,34,5
+Campo Victoria,Campo Victoria,2025,869,230,12,13.81,24.588519,-107.544317,23.16,costera,0,6
+Licenciado Benito Juárez (Campo Gobierno),Licenciado Benito Juárez (Campo Gobierno),2025,35338,9444,501,14.18,24.65737,-107.540778,18.22,urbana,0,9
+Villa Morelos (Chama),Villa Morelos (Chama),2025,290,74,4,13.79,24.677938,-107.579103,13.73,rural,0,5
+Plan de Ayala (El Zanjón),Plan de Ayala (El Zanjón),2025,294,56,3,10.2,24.642904,-107.656674,12.35,costera,0,6
+Iraguato,Iraguato,2025,499,108,6,12.02,24.626584,-107.666199,13.9,costera,0,6
+Colonia Primavera,Colonia Primavera,2025,493,123,7,14.2,24.70029,-107.794722,9.69,costera,0,6
+El Tetuán Nuevo,El Tetuán Nuevo,2025,315,69,4,12.7,24.62283,-107.906627,23.91,costera,0,6
+Alto del Vergel,Alto del Vergel,2025,347,94,5,14.41,24.722254,-107.796281,8.56,rural,0,5
+Ejido la Paloma,Ejido la Paloma,2025,663,165,9,13.57,24.843374,-107.655532,10.35,rural,0,5
+Monte Calvario,Monte Calvario,2025,273,63,3,10.99,24.749621,-107.738874,2.06,rural,9,5
+Constituyentes de Sinaloa,Constituyentes de Sinaloa,2025,328,76,4,12.2,25.02026,-107.885208,33.92,rural,0,5
+Colonia Ensenada (Tecomate),Colonia Ensenada (Tecomate),2025,657,155,8,12.18,24.992204,-107.871871,30.55,rural,0,5
+Ejido el Caimancito,Ejido el Caimancito,2025,349,90,5,14.33,24.813524,-107.706762,6.63,rural,0,5
+El Realito,El Realito,2025,415,92,5,12.05,24.633084,-107.666609,13.19,costera,0,6
+Campo Lo de Beltrán,Campo Lo de Beltrán,2025,536,145,8,14.93,24.815848,-107.612468,10.34,rural,0,5
+Campo San Severo,Campo San Severo,2025,507,134,7,13.81,24.699081,-107.491302,20.82,rural,0,5
+La Colonia,La Colonia,2025,295,68,4,13.56,24.789459,-107.799926,9.06,costera,0,6
+Campo Berlín (Berlín),Campo Berlín (Berlín),2025,416,92,5,12.02,24.824588,-107.632983,9.61,rural,0,5
+San Blas,San Blas,2025,505,124,7,13.86,24.872444,-107.654163,13.46,rural,0,5
+San Emilión,San Emilión,2025,611,161,9,14.73,24.753719,-107.517167,17.41,rural,0,5
+Yipao [Agrícola],Yipao [Agrícola],2025,281,74,4,14.23,24.726493,-107.614241,8.03,costera,0,6
